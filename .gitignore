@@ -13,6 +13,7 @@
 
 # Editor
 .vscode/settings.json
+/cmd/taskmasterd/__debug_bin*
 
 /docs/
 
